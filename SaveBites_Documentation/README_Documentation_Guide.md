@@ -1,3 +1,4 @@
+
 # SaveBites – Documentation Package Guide
 
 Welcome! This folder contains everything your team needs to understand, present, and defend the SaveBites project.
