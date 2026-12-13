@@ -450,5 +450,5 @@ SaveBites aims to turn surplus food into an opportunity by connecting restaurant
 **Project:** SaveBites – Surplus Food Marketplace  
 **Development Environment:** XAMPP  
 **Backend:** PHP  
-**Database:** MySQL / MariaDB  
+**Database:** MySQL / 
 **Repository:** [GitHub – SaveBites](https://github.com/jana-haitham/SaveBites)
