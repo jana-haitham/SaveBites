@@ -1,0 +1,279 @@
+body[data-user-theme="customer"] {
+  --forest: #27623f;
+  --sage: #59a675;
+  --pale: #e2f0e5;
+  --cream: #f7f5ed;
+  --sand: #d1b477;
+  --ink: #242d26;
+  --muted: #6d786f;
+  --line: #e1e9e3;
+  --terra: #c96d50;
+  --shadow: 0 14px 40px rgba(39, 77, 52, 0.09);
+  --role-accent: #398653;
+  --role-accent-hover: #2f7047;
+  --role-accent-ink: #fff;
+  --role-accent-border: #f8fbf8;
+  --role-soft: #e8f3eb;
+  --role-outline: #c9dccd;
+  --role-focus-ring: rgba(57, 134, 83, 0.2);
+  --role-shadow-color: rgba(39, 77, 52, 0.14);
+}
+
+body[data-user-theme="restaurant"] {
+  --forest: #a64c1d;
+  --sage: #e7833b;
+  --pale: #f7e2d1;
+  --cream: #f7f5ed;
+  --sand: #e3b46c;
+  --ink: #32261f;
+  --muted: #7d7066;
+  --line: #eee2d8;
+  --terra: #c65d46;
+  --shadow: 0 14px 40px rgba(112, 54, 24, 0.12);
+  --role-accent: #d9742d;
+  --role-accent-hover: #b95d20;
+  --role-accent-ink: #fff;
+  --role-accent-border: #fff9f3;
+  --role-soft: #f7e8da;
+  --role-outline: #e4c2a9;
+  --role-focus-ring: rgba(217, 116, 45, 0.22);
+  --role-shadow-color: rgba(112, 54, 24, 0.16);
+}
+
+body[data-user-theme="admin"] {
+  --forest: #20243a;
+  --sage: #e87961;
+  --pale: #e9e5f5;
+  --cream: #f7f5ed;
+  --sand: #c65d46;
+  --ink: #292929;
+  --muted: #777984;
+  --line: #ece9e3;
+  --terra: #c65d46;
+  --shadow: 0 14px 40px rgba(32, 36, 58, 0.08);
+  --role-accent: #20243a;
+  --role-accent-hover: #343a55;
+  --role-accent-ink: #fff;
+  --role-accent-border: #f8f5ef;
+  --role-soft: #eeecf5;
+  --role-outline: #d6d3e2;
+  --role-focus-ring: rgba(32, 36, 58, 0.18);
+  --role-shadow-color: rgba(32, 36, 58, 0.16);
+}
+
+body.home-page[data-user-theme] {
+  --forest: #354f3e;
+  --sage: #789477;
+  --pale: #e8e8d8;
+  --cream: #f7f5ed;
+  --sand: #d9a56c;
+  --ink: #252b25;
+  --muted: #73796f;
+  --line: #e8e8df;
+  --terra: #c96d50;
+  --shadow: 0 14px 40px rgba(42, 58, 43, 0.09);
+  --role-accent: #354f3e;
+  --role-accent-hover: #2c4635;
+  --role-accent-ink: #fff;
+  --role-accent-border: #f7f5ed;
+  --role-soft: #e8e8d8;
+  --role-outline: #d5d9cd;
+  --role-focus-ring: rgba(53, 79, 62, 0.2);
+  --role-shadow-color: rgba(42, 58, 43, 0.14);
+}
+
+body[data-user-theme] .topbar {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  background: var(--cream);
+  border-bottom-color: var(--line);
+}
+
+body[data-user-theme] .nav-actions {
+  display: contents;
+}
+
+body[data-user-theme] .nav-home-links {
+  justify-content: center;
+}
+
+body[data-user-theme] .nav-role-links {
+  justify-content: flex-end;
+}
+
+.brand-mark,
+.brand-mark-wrap,
+.side-brand img {
+  width: 42px;
+  height: 42px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  object-fit: contain;
+}
+
+.brand-mark img,
+.brand-mark-wrap img {
+  display: block;
+  width: 42px;
+  height: 42px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  object-fit: contain;
+}
+
+body[data-user-theme] .brand {
+  gap: 11px;
+  color: #354f3e;
+  font: 800 21px/1 "Manrope", sans-serif;
+  letter-spacing: -0.8px;
+}
+
+body[data-user-theme] .btn:hover {
+  box-shadow: 0 8px 18px var(--role-shadow-color);
+}
+
+body[data-user-theme] .secondary,
+body[data-user-theme] .eyebrow,
+body[data-user-theme] .soft-band,
+body[data-user-theme] .status,
+body[data-user-theme] .page-layout .notice {
+  background: var(--role-soft);
+}
+
+body[data-user-theme] .outline {
+  border-color: var(--role-outline);
+}
+
+body[data-user-theme] .page-layout {
+  background: var(--cream);
+  grid-template-columns: minmax(0, 1fr);
+}
+
+body[data-user-theme] .sidebar,
+body[data-user-theme] .page-sidebar {
+  background: var(--forest);
+}
+
+body[data-user-theme] .page-sidebar a {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+body[data-user-theme] .page-layout .notice {
+  border-color: var(--role-outline);
+  color: var(--forest);
+}
+
+body[data-user-theme] input:focus,
+body[data-user-theme] select:focus,
+body[data-user-theme] textarea:focus,
+body[data-user-theme] button:focus-visible,
+body[data-user-theme] a:focus-visible {
+  outline-color: var(--sage);
+  box-shadow: 0 0 0 3px var(--role-focus-ring);
+}
+
+body[data-user-theme="customer"] .customer-cart-link {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: #fff;
+  color: var(--forest);
+  transition: background-color 160ms ease, border-color 160ms ease,
+    color 160ms ease, transform 160ms ease;
+}
+
+body[data-user-theme="customer"] .customer-cart-link:hover,
+body[data-user-theme="customer"] .customer-cart-link.is-active {
+  transform: translateY(-1px);
+  border-color: var(--sage);
+  background: var(--role-soft);
+  color: var(--forest);
+}
+
+.customer-cart-link svg,
+.profile-avatar-icon,
+.user-pill .avatar svg,
+.profile-icon-link svg {
+  width: 19px;
+  height: 19px;
+}
+
+body[data-user-theme="customer"] .user-pill .avatar {
+  background: var(--role-soft);
+  color: var(--forest);
+}
+
+.nav-home-links,
+.nav-role-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 11px;
+  min-width: 0;
+}
+
+.role-nav-link {
+  color: #596258;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+.role-nav-link:hover {
+  color: var(--forest);
+}
+
+.role-nav-link.is-active {
+  color: var(--forest);
+  font-weight: 800;
+}
+
+.nav-divider {
+  width: 1px;
+  height: 18px;
+  flex: 0 0 1px;
+  background: var(--line);
+}
+
+.profile-icon-link {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: #fff;
+  color: var(--forest);
+  transition: background-color 160ms ease, border-color 160ms ease,
+    color 160ms ease, transform 160ms ease;
+}
+
+.profile-icon-link:hover {
+  transform: translateY(-1px);
+  border-color: var(--sage);
+  background: var(--role-soft, #e9eee5);
+  color: var(--forest);
+}
+
+@media (max-width: 600px) {
+  body[data-user-theme] .brand {
+    font-size: 17px;
+  }
+
+  .role-nav-link {
+    font-size: 12px;
+  }
+
+  .profile-icon-link {
+    width: 36px;
+    height: 36px;
+  }
+}

@@ -1,0 +1,22 @@
+.codegraphy/*
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration
+config.local.php
+
+# Dependencies
+vendor/
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

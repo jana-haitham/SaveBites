@@ -1,0 +1,607 @@
+.register-shell {
+  grid-template-columns: minmax(0, 1fr) minmax(490px, 0.96fr);
+}
+
+.register-panel {
+  align-items: stretch;
+}
+
+.register-card {
+  display: block;
+  width: min(590px, 100%);
+  max-width: none;
+  min-height: 0;
+  margin: auto;
+  padding: clamp(26px, 3.2vw, 40px);
+  overflow: visible;
+  border-radius: 28px;
+}
+
+.register-card .card-heading {
+  margin-bottom: 20px;
+}
+
+.register-card .card-heading h2 {
+  margin-top: 9px;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.register-form .form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 13px;
+}
+
+.register-form .full-width {
+  grid-column: 1 / -1;
+}
+
+.register-field {
+  min-width: 0;
+}
+
+.register-form .register-field > label,
+.role-fieldset legend {
+  display: block;
+  margin: 14px 0 7px;
+  color: #35453a;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.register-form .input-wrap input,
+.restaurant-grid > .register-field > input,
+.restaurant-grid textarea {
+  height: 48px;
+  padding-top: 0;
+  padding-bottom: 0;
+  font-size: 12px;
+}
+
+.register-form .input-wrap input {
+  padding-left: 42px;
+}
+
+.register-form .input-icon {
+  left: 13px;
+  width: 17px;
+  height: 17px;
+}
+
+.register-form .password-wrap input {
+  padding-right: 54px;
+}
+
+.register-form .password-toggle {
+  right: 5px;
+  width: 36px;
+  height: 36px;
+}
+
+.role-fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.role-fieldset legend {
+  padding: 0;
+}
+
+.role-picker {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.role-option {
+  position: relative;
+  min-width: 0;
+}
+
+.role-option input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.role-option label {
+  min-height: 68px;
+  margin: 0;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #e3e7df;
+  border-radius: 14px;
+  background: #fcfcf8;
+  cursor: pointer;
+  transition: border-color 180ms ease, background 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.role-option label::before {
+  content: none;
+}
+
+.role-option label:hover {
+  transform: translateY(-1px);
+  border-color: #b7c8b3;
+}
+
+.role-option input:checked + label {
+  border-color: var(--login-green);
+  background: #f0f5ed;
+  box-shadow: 0 0 0 3px rgba(85, 123, 69, 0.1);
+}
+
+.role-option input:focus-visible + label {
+  outline: 3px solid rgba(85, 123, 69, 0.22);
+  outline-offset: 2px;
+}
+
+.role-icon {
+  width: 37px;
+  height: 37px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  border-radius: 12px;
+  background: #e8f0e5;
+  color: var(--login-green);
+}
+
+.restaurant-role-icon {
+  background: #f8e9df;
+  color: var(--login-terra);
+}
+
+.role-icon svg {
+  width: 21px;
+  height: 21px;
+}
+
+.role-text {
+  min-width: 0;
+}
+
+.role-text strong,
+.role-text small {
+  display: block;
+}
+
+.role-text strong {
+  color: var(--login-forest);
+  font: 800 11px/1.35 "Manrope", sans-serif;
+}
+
+.role-text small {
+  margin-top: 3px;
+  color: #788078;
+  font-size: 9px;
+  line-height: 1.35;
+}
+
+.restaurant-fields {
+  width: 100%;
+  max-height: 0;
+  margin-top: 0;
+  padding: 0 15px;
+  overflow: hidden;
+  border: 1px solid transparent;
+  border-radius: 16px;
+  background: #fbfaf5;
+  opacity: 0;
+  transform: translateY(-4px);
+  transition: max-height 300ms ease, opacity 220ms ease, transform 220ms ease, margin 220ms ease, padding 220ms ease;
+}
+
+.restaurant-fields[hidden] {
+  display: none;
+}
+
+.restaurant-fields.is-visible {
+  max-height: 1200px;
+  margin-top: 15px;
+  padding: 15px;
+  border-color: #e8e4d8;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.restaurant-fields-heading {
+  margin-bottom: 5px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.restaurant-heading-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  border-radius: 11px;
+  background: #f8e9df;
+  color: var(--login-terra);
+}
+
+.restaurant-heading-icon svg {
+  width: 19px;
+  height: 19px;
+}
+
+.restaurant-fields-heading strong,
+.restaurant-fields-heading small {
+  display: block;
+}
+
+.restaurant-fields-heading strong {
+  color: var(--login-forest);
+  font: 800 12px/1.4 "Manrope", sans-serif;
+}
+
+.restaurant-fields-heading small {
+  margin-top: 2px;
+  color: var(--login-muted);
+  font-size: 10px;
+}
+
+.restaurant-grid {
+  gap: 0 12px !important;
+}
+
+.restaurant-grid textarea {
+  min-height: 70px;
+  height: auto;
+  padding: 11px 12px !important;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.restaurant-grid > .register-field > input {
+  padding-right: 12px;
+  padding-left: 12px;
+}
+
+.password-grid {
+  margin-top: 2px;
+  align-items: start;
+}
+
+.password-strength {
+  margin: 8px 1px 0;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #879087;
+  font-size: 9px;
+  line-height: 1.35;
+}
+
+.strength-bars {
+  width: 72px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  flex: 0 0 auto;
+}
+
+.strength-bars span {
+  height: 4px;
+  border-radius: 99px;
+  background: #e6e9e2;
+  transition: background 180ms ease;
+}
+
+.password-strength[data-strength="1"] .strength-bars span:nth-child(-n + 1) {
+  background: #c65b45;
+}
+
+.password-strength[data-strength="2"] .strength-bars span:nth-child(-n + 2) {
+  background: #df9b4a;
+}
+
+.password-strength[data-strength="3"] .strength-bars span:nth-child(-n + 3) {
+  background: #87a65b;
+}
+
+.password-strength[data-strength="4"] .strength-bars span {
+  background: #557b45;
+}
+
+.terms-option {
+  position: relative;
+  margin: 19px 0 2px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  column-gap: 4px;
+  row-gap: 4px;
+  color: #737d73;
+  font-size: 10px;
+  line-height: 1.55;
+}
+
+.terms-option input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.terms-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.terms-check {
+  width: 17px;
+  height: 17px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  margin-top: 1px;
+  border: 1px solid #cbd4c8;
+  border-radius: 5px;
+  background: #fff;
+  transition: background 160ms ease, border-color 160ms ease;
+}
+
+.terms-check::after {
+  width: 8px;
+  height: 4px;
+  content: "";
+  border-bottom: 2px solid #fff;
+  border-left: 2px solid #fff;
+  opacity: 0;
+  transform: translateY(-1px) rotate(-45deg);
+}
+
+.terms-option input:checked + .terms-label .terms-check {
+  border-color: var(--login-green);
+  background: var(--login-green);
+}
+
+.terms-option input:checked + .terms-label .terms-check::after {
+  opacity: 1;
+}
+
+.terms-option input:focus-visible + .terms-label .terms-check {
+  outline: 3px solid rgba(85, 123, 69, 0.2);
+  outline-offset: 2px;
+}
+
+.terms-link {
+  color: var(--login-forest);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: rgba(53, 79, 62, 0.35);
+  text-underline-offset: 2px;
+}
+
+.terms-link:hover {
+  text-decoration-color: currentColor;
+}
+
+.terms-dialog {
+  width: min(540px, calc(100% - 32px));
+  max-height: min(80vh, 680px);
+  padding: 0;
+  overflow: auto;
+  border: 1px solid rgba(53, 79, 62, 0.14);
+  border-radius: 22px;
+  background: #fffefa;
+  color: #35453a;
+  box-shadow: 0 24px 80px rgba(32, 46, 35, 0.24);
+}
+
+.terms-dialog::backdrop {
+  background: rgba(22, 34, 27, 0.48);
+  backdrop-filter: blur(3px);
+}
+
+.terms-dialog-content {
+  padding: clamp(22px, 5vw, 34px);
+}
+
+.terms-dialog-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 17px;
+}
+
+.terms-dialog-eyebrow {
+  color: var(--login-green);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.terms-dialog-heading h2 {
+  margin: 6px 0 0;
+  color: var(--login-forest);
+  font: 800 23px/1.2 "Manrope", sans-serif;
+}
+
+.terms-dialog-close {
+  min-height: 34px;
+  padding: 0 12px;
+  border: 1px solid #e3e7df;
+  border-radius: 9px;
+  background: #fff;
+  color: #536157;
+  font: 700 11px "DM Sans", sans-serif;
+  cursor: pointer;
+}
+
+.terms-dialog-close:hover {
+  border-color: #b7c8b3;
+  background: #f5f8f1;
+}
+
+.terms-dialog-content > p,
+.terms-dialog-content li {
+  color: #68746a;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.terms-dialog-content ul {
+  padding-left: 20px;
+}
+
+.terms-dialog-content li + li {
+  margin-top: 8px;
+}
+
+.terms-dialog-content .terms-dialog-note {
+  margin: 18px 0 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #f3f6ef;
+  color: var(--login-forest);
+  font-weight: 600;
+}
+
+.register-form .submit-button {
+  margin-top: 17px;
+}
+
+.register-card .register-link {
+  margin-top: 19px;
+}
+
+.register-errors {
+  margin: 0 0 16px;
+  padding: 12px 15px 12px 32px;
+  border: 1px solid #f0d7d0;
+  border-radius: 13px;
+  background: #fff3ef;
+  color: #8f382c;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.register-errors li + li {
+  margin-top: 3px;
+}
+
+.register-panel > .login-panel-footer {
+  margin-right: auto;
+  margin-left: auto;
+}
+
+@media (max-width: 980px) {
+  .register-shell {
+    grid-template-columns: minmax(0, 0.9fr) minmax(430px, 1fr);
+  }
+
+  .register-card {
+    padding: 27px;
+  }
+
+  .role-option label {
+    padding: 9px;
+    gap: 8px;
+  }
+
+  .role-icon {
+    width: 33px;
+    height: 33px;
+  }
+
+  .role-text small {
+    font-size: 8px;
+  }
+}
+
+@media (max-width: 760px) {
+  .register-shell {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .register-panel {
+    align-items: center;
+  }
+
+  .register-card {
+    width: min(590px, 100%);
+    padding: clamp(24px, 6vw, 34px);
+  }
+
+  .register-panel > .login-panel-footer {
+    width: min(590px, 100%);
+  }
+}
+
+@media (max-width: 520px) {
+  .register-form .form-grid,
+  .register-form .restaurant-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .register-form .full-width {
+    grid-column: 1;
+  }
+
+  .role-picker {
+    gap: 8px;
+  }
+
+  .role-option label {
+    min-height: 64px;
+    padding: 8px;
+    gap: 7px;
+  }
+
+  .role-icon {
+    width: 31px;
+    height: 31px;
+    border-radius: 10px;
+  }
+
+  .role-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .role-text strong {
+    font-size: 10px;
+  }
+
+  .role-text small {
+    font-size: 8px;
+  }
+
+  .restaurant-fields.is-visible {
+    padding: 12px;
+  }
+}
+
+@media (max-width: 620px) {
+  .register-form .password-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .role-option label,
+  .restaurant-fields,
+  .strength-bars span {
+    transition: none;
+  }
+}
